@@ -1,0 +1,171 @@
+{
+  "build": "GRCh38",
+  "traits": [
+    {
+      "id": "red_hair",
+      "name": "Red hair (MC1R)",
+      "confidence": "moderate",
+      "sites": [
+        {
+          "rsid": "rs1805006",
+          "chrom": "16",
+          "pos": 89919510,
+          "ref": "C",
+          "effect": "A",
+          "label": "D84E"
+        },
+        {
+          "rsid": "rs11547464",
+          "chrom": "16",
+          "pos": 89919683,
+          "ref": "G",
+          "effect": "A",
+          "label": "R142H"
+        },
+        {
+          "rsid": "rs1805007",
+          "chrom": "16",
+          "pos": 89919709,
+          "ref": "C",
+          "effect": "T",
+          "label": "R151C"
+        },
+        {
+          "rsid": "rs1110400",
+          "chrom": "16",
+          "pos": 89919722,
+          "ref": "T",
+          "effect": "C",
+          "label": "I155T"
+        },
+        {
+          "rsid": "rs1805008",
+          "chrom": "16",
+          "pos": 89919736,
+          "ref": "C",
+          "effect": "T",
+          "label": "R160W"
+        },
+        {
+          "rsid": "rs1805009",
+          "chrom": "16",
+          "pos": 89920138,
+          "ref": "G",
+          "effect": "C",
+          "label": "D294H"
+        }
+      ],
+      "phenotypes": [
+        "no strong red hair variant found",
+        "carrier; red hair unlikely",
+        "red hair likely"
+      ],
+      "note": "Counts six strong MC1R variants only. Rarer variants and other genes also affect hair color.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/7581459/",
+        "https://pubmed.ncbi.nlm.nih.gov/17952075/"
+      ],
+      "model": "any_site"
+    },
+    {
+      "id": "earwax",
+      "name": "Earwax type (ABCC11)",
+      "confidence": "high",
+      "sites": [
+        {
+          "rsid": "rs17822931",
+          "chrom": "16",
+          "pos": 48224287,
+          "ref": "C",
+          "effect": "T",
+          "label": "G180R"
+        }
+      ],
+      "phenotypes": [
+        "wet",
+        "wet (carries dry)",
+        "dry"
+      ],
+      "note": "One variant explains almost all of the difference.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/16444273/"
+      ],
+      "model": "single_site"
+    },
+    {
+      "id": "lactase",
+      "name": "Lactase persistence (MCM6/LCT)",
+      "confidence": "moderate",
+      "sites": [
+        {
+          "rsid": "rs4988235",
+          "chrom": "2",
+          "pos": 135851076,
+          "ref": "G",
+          "effect": "A",
+          "label": "-13910C>T"
+        }
+      ],
+      "phenotypes": [
+        "likely lactose intolerant as an adult",
+        "likely digests lactose",
+        "likely digests lactose"
+      ],
+      "note": "This marker is mainly informative for European ancestry; other variants exist elsewhere.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/11788828/"
+      ],
+      "model": "single_site"
+    },
+    {
+      "id": "bitter_taste",
+      "name": "Bitter taste, PTC/PROP (TAS2R38)",
+      "confidence": "moderate",
+      "sites": [
+        {
+          "rsid": "rs713598",
+          "chrom": "7",
+          "pos": 141973545,
+          "ref": "C",
+          "effect": "G",
+          "label": "A49P"
+        }
+      ],
+      "phenotypes": [
+        "likely non-taster",
+        "likely taster",
+        "likely taster"
+      ],
+      "note": "Uses one of the three common TAS2R38 variants as a stand-in for the haplotype.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/12595690/"
+      ],
+      "model": "single_site"
+    },
+    {
+      "id": "eye_color",
+      "name": "Eye color (HERC2/OCA2)",
+      "confidence": "rough estimate",
+      "sites": [
+        {
+          "rsid": "rs12913832",
+          "chrom": "15",
+          "pos": 28120472,
+          "ref": "A",
+          "effect": "G",
+          "label": "HERC2 intronic"
+        }
+      ],
+      "phenotypes": [
+        "brown or green more likely",
+        "brown or green more likely",
+        "blue or light more likely"
+      ],
+      "note": "Eye color involves several genes; this is the single largest one.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/18172690/"
+      ],
+      "model": "single_site"
+    }
+  ]
+}

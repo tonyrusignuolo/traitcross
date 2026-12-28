@@ -1,0 +1,14 @@
+##fileformat=VCFv4.2
+##source=traitcross made-up example, not a real person
+##INFO=<ID=END,Number=1,Type=Integer,Description="End of reference block">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+##contig=<ID=chr2,length=242193529>
+##contig=<ID=chr7,length=159345973>
+##contig=<ID=chr15,length=101991189>
+##contig=<ID=chr16,length=90338345>
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	example_a
+chr2	135851076	.	G	A	.	PASS	.	GT	0/1
+chr7	141973545	.	C	G	.	PASS	.	GT	1/1
+chr15	28120472	.	A	G	.	PASS	.	GT	0/1
+chr16	48224287	.	C	T	.	PASS	.	GT	0/1
+chr16	89919683	.	G	A	.	PASS	.	GT	0/1

@@ -1,0 +1,23 @@
+# Never commit real genetic data
+*.vcf
+*.vcf.gz
+*.bcf
+*.tbi
+*.csi
+*.bam
+*.cram
+*.fastq*
+*.fq*
+# ...except the made-up examples
+!examples/*.vcf
+
+__pycache__/
+*.egg-info/
+.venv/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.claude/
+.cursor/
+.env
